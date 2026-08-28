@@ -1,9 +1,3 @@
-Đúng rồi. Với code bạn đưa, mình có thể làm README **đúng theo project thực tế hơn**, thay vì README chung chung. Code này thực chất dùng **ESP32/Arduino-style controller + MPU6050 DMP + PID_v1 + L298N**, với 2 motor và có thêm PID xoay `rot`.
-
-Có một điểm cần lưu ý: code hiện tại dùng các chân `11, 10, 9, 3, 5, 6` và `attachInterrupt(0,...)`, đây là kiểu chân của **Arduino Uno/Nano**, **không phải pin mapping thông thường của ESP32**. Nếu bạn thực sự chạy code này trên ESP32 thì cần sửa phần GPIO và interrupt.
-
-Dưới đây là README bám sát code bạn gửi:
-
 # Self-Balancing Robot — MPU6050 + PID
 
 A two-wheel self-balancing robot based on an **MPU6050 IMU**, **PID control**, and two DC geared motors.
