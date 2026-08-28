@@ -9,7 +9,7 @@ The controller continuously reads the robot's orientation from the MPU6050 DMP, 
   <img src="IMG_20260828_150247_1.jpg" width="600">
 </p>
 ### Video Demo:
-<video src="https://raw.githubusercontent.com/luongbanguyenkhanh/Self-Balacing-Robot/main/VID_20260828_150321_1.mp4" controls width="600">
+<video src="VID_20260828_150321_1.mp4" controls width="600">
 </video>
 The robot consists of:
 
