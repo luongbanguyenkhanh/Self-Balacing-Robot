@@ -5,7 +5,9 @@ A two-wheel self-balancing robot based on an **MPU6050 IMU**, **PID control**, a
 The controller continuously reads the robot's orientation from the MPU6050 DMP, calculates the pitch angle, and uses a PID controller to drive the two motors in order to keep the robot upright.
 
 ## Project Overview
-
+![Self-Balancing Robot](https://github.com/luongbanguyenkhanh/Self-Balacing-Robot/IMG_20260828_150247_1.jpg)
+### Video Demo:
+[▶️ Watch the Self-Balancing Robot Demo](https://github.com/luongbanguyenkhanh/Self-Balacing-Robot/VID_20260828_150321_1.mp4)
 The robot consists of:
 
 * MPU6050 IMU
